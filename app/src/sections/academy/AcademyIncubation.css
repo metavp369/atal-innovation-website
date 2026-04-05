@@ -1,0 +1,357 @@
+.academy-incubation {
+  padding: 8rem 0;
+  background: #FFFFFF;
+}
+
+/* Header */
+.incubation-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+/* Stats */
+.incubation-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.incubation-stat {
+  text-align: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #F4F4F2 0%, #FFFFFF 100%);
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.incubation-stat-value {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1F3C88;
+  margin-bottom: 0.25rem;
+}
+
+.incubation-stat-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Benefits Grid */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.benefit-card {
+  padding: 2rem;
+  background: #F8F8F7;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+  background: #FFFFFF;
+  border-color: rgba(31, 60, 136, 0.2);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+  transform: translateY(-4px);
+}
+
+.benefit-icon {
+  display: inline-flex;
+  padding: 1rem;
+  background: rgba(31, 60, 136, 0.1);
+  border-radius: 12px;
+  color: #1F3C88;
+  margin-bottom: 1.25rem;
+}
+
+.benefit-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin-bottom: 0.75rem;
+}
+
+.benefit-description {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+/* Portfolio Section */
+.portfolio-section {
+  background: linear-gradient(135deg, #F4F4F2 0%, #FFFFFF 100%);
+  border-radius: 20px;
+  padding: 2.5rem;
+  margin-bottom: 3rem;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.portfolio-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.portfolio-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1A1A1A;
+}
+
+.portfolio-title svg {
+  color: #1F3C88;
+}
+
+.portfolio-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #1F3C88;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.portfolio-link:hover {
+  gap: 0.75rem;
+}
+
+/* Startups Grid */
+.startups-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.startup-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: #FFFFFF;
+  border-radius: 12px;
+  border: 1px solid #E8E8E6;
+  transition: all 0.2s ease;
+}
+
+.startup-card:hover {
+  border-color: rgba(31, 60, 136, 0.3);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.startup-avatar {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1F3C88 0%, #3d5cb8 100%);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.startup-info {
+  flex: 1;
+}
+
+.startup-name {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin-bottom: 0.125rem;
+}
+
+.startup-focus {
+  font-size: 0.75rem;
+  color: #888;
+}
+
+.startup-stage {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.375rem 0.75rem;
+  border-radius: 100px;
+}
+
+.startup-stage.seed {
+  background: rgba(255, 193, 7, 0.15);
+  color: #F9A825;
+}
+
+.startup-stage.early {
+  background: rgba(0, 150, 136, 0.15);
+  color: #00897B;
+}
+
+.startup-stage.growth {
+  background: rgba(31, 60, 136, 0.15);
+  color: #1F3C88;
+}
+
+.startup-stage.series-a {
+  background: rgba(156, 39, 176, 0.15);
+  color: #8E24AA;
+}
+
+/* CTA */
+.incubation-cta {
+  background: linear-gradient(135deg, #1F3C88 0%, #2d4a9a 100%);
+  border-radius: 20px;
+  padding: 3rem;
+}
+
+.cta-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.cta-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.cta-text {
+  flex: 1;
+}
+
+.cta-text h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 0.5rem;
+}
+
+.cta-text p {
+  font-size: 0.9375rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 500px;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 2rem;
+  background: #FFFFFF;
+  color: #1F3C88;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.cta-button:hover {
+  background: #F4F4F2;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .incubation-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .cta-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .cta-text p {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .academy-incubation {
+    padding: 5rem 0;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .portfolio-section {
+    padding: 1.5rem;
+  }
+  
+  .portfolio-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .startups-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .incubation-cta {
+    padding: 2rem;
+  }
+  
+  .cta-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .incubation-stats {
+    gap: 1rem;
+  }
+  
+  .incubation-stat {
+    padding: 1rem;
+  }
+  
+  .incubation-stat-value {
+    font-size: 1.5rem;
+  }
+  
+  .benefit-card {
+    padding: 1.5rem;
+  }
+  
+  .startup-stage {
+    display: none;
+  }
+}
